@@ -1,0 +1,17 @@
+# Hand Gesture Controlled Mouse Pro - Python 3.11 on Windows
+#
+# mediapipe is pinned to 0.10.21 because newer releases removed the bundled-model
+# "mp.solutions.hands" API. The code also supports the newer Tasks API as a fallback
+# (needs assets/models/hand_landmarker.task - see README), but 0.10.21 needs no extra download.
+# mediapipe 0.10.21 requires numpy < 2, so numpy and opencv are held to compatible ranges.
+# These pins are chosen from MediaPipe's release history and have NOT yet been
+# installed together on your machine - the first `pip install` is the real test.
+mediapipe==0.10.21
+numpy>=1.26,<2
+opencv-python>=4.8,<4.12
+pyautogui>=0.9.54
+customtkinter>=5.2
+Pillow>=10.0
+SpeechRecognition>=3.10
+PyAudio>=0.2.14
+pytest>=8.0
